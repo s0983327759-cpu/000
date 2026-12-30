@@ -3,27 +3,89 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>周子墨｜資料應用實習履歷</title>
+  <meta name="description" content="洪宏恩的個人履歷與數位內容設計作品。">
+  <title>洪宏恩｜數位內容設計・個人履歷</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body id="top" class="theme2">
-<header><a href="#top">周子墨 ／ DEVELOPER</a><nav aria-label="履歷導覽"><a href="#experience">經歷</a><a href="#skills">技能</a><a href="#projects">作品</a></nav></header>
-<main>
-  <!-- 換成自己的照片，保留檔名並修改圖片說明。 -->
-  <section class="hero">
-    <img src="profile.jpg" alt="周子墨的履歷示意照片" width="440" height="520">
-    <div><p class="role">資料應用實習</p><h1>周子墨</h1><p class="intro">用 Python 把散落的資料整理成可以查詢的小工具。</p><a href="#projects">看我的開發紀錄 ↓</a></div>
-  </section>
-  <div class="layout"><aside>
-    <h2>學歷與方向</h2><p>文藻外語大學<br>數位內容應用與管理系</p><p>學習方向<br>資料處理與網站實作</p>
-    <h2 id="skills">核心技能</h2><ul><li>Python 檔案處理</li><li>CSV 清理</li><li>Flask 路由</li></ul>
-  </aside><div class="content">
-    <!-- 用自己的經歷說明擔任什麼角色、完成什麼事情。 -->
-    <section id="experience"><h2>相關經歷</h2><p class="date">2026.09 — 2026.12</p><h3>程式設計課｜資料整理</h3><p>整理六部電影的片長與類型，逐筆檢查缺值，再用三種查詢條件測試結果。</p><p class="date">2026.03 — 2026.06</p><h3>電影研究社｜放映紀錄</h3><p>統一每場放映紀錄的欄位名稱，讓下一屆幹部能按類型找出片單。</p></section>
-    <section id="projects"><h2>開發紀錄</h2><div class="works">
-      <article><h3>社團選片站</h3><p>社員想找科幻片。我用 Flask 讀取 CSV，讓使用者選擇類型並看見符合的結果。</p><small>Python、Flask、6 筆測試資料</small></article>
-      <article><h3>出席紀錄檢查器</h3><p>活動簽到表出現重複資料。我寫程式比對學號，列出需要人工核對的紀錄。</p><small>CSV、字典、重複資料測試</small></article>
-    </div></section>
-  </div></div>
-</main><footer><a href="#top">回到頁首 ↑</a></footer>
-</body></html>
+  <header class="site-header">
+    <a class="brand" href="#top">RUX<span> / </span>洪宏恩</a>
+    <nav aria-label="履歷導覽">
+      <a href="#experience">經歷</a>
+      <a href="#skills">技能</a>
+      <a href="#projects">作品</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="name">
+      <img src="profile.jpg" alt="洪宏恩的個人履歷照片" width="440" height="520">
+      <div class="hero-copy">
+        <p class="role">數位內容應用與管理系</p>
+        <h1 id="name">洪宏恩</h1>
+        <p class="english-name">Rux</p>
+        <p class="intro">我對 3D 建模、動畫及數位創作充滿興趣，喜歡透過實際操作與反覆嘗試，將想法轉化為具體的作品，並持續學習網頁設計與新媒體工具。</p>
+        <a class="cta" href="#projects">查看我的作品 <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <div class="layout">
+      <aside aria-label="個人背景與技能">
+        <section>
+          <h2>學歷與方向</h2>
+          <p class="school">文藻外語大學</p>
+          <p>數位內容應用與管理系</p>
+          <p class="muted">學習方向：3D 場景、動畫與互動設計</p>
+        </section>
+        <section id="skills">
+          <h2>核心技能</h2>
+          <ul class="skills">
+            <li><strong>Maya</strong><span>3D 建模與場景設計</span></li>
+            <li><strong>VRoid Studio</strong><span>虛擬角色設計</span></li>
+            <li><strong>Unity</strong><span>基礎互動製作</span></li>
+            <li><strong>HTML・CSS</strong><span>基礎網頁設計</span></li>
+            <li><strong>FL Studio</strong><span>音樂與聲音創作</span></li>
+          </ul>
+        </section>
+      </aside>
+
+      <div class="content">
+        <section id="experience">
+          <h2>學習經歷</h2>
+          <div class="experience-item">
+            <p class="date">大學課程・專題製作</p>
+            <h3>3D 場景與數位敘事</h3>
+            <p>依照故事大綱構思場景，練習使用 Maya 建立室內空間與物件，透過環境配置呈現角色背景與故事氛圍。</p>
+          </div>
+          <div class="experience-item">
+            <p class="date">大學課程・網頁實作</p>
+            <h3>靜態履歷網頁</h3>
+            <p>學習使用 HTML 組織網頁內容、以 CSS 設計個人風格與響應式版面，練習將課程成果整理成線上作品。</p>
+          </div>
+        </section>
+
+        <section id="projects">
+          <h2>個人作品</h2>
+          <div class="works">
+            <article>
+              <p class="project-type">3D 場景設計</p>
+              <h3>故事場景建模</h3>
+              <p>以貧困家庭及孤兒院為故事背景，構思室內空間與走廊場景，讓環境細節呼應故事情節。</p>
+              <small>Maya・場景構思・3D 建模</small>
+            </article>
+            <article>
+              <p class="project-type">角色設計</p>
+              <h3>璃光 LIGUANG</h3>
+              <p>設計原創男性虛擬角色，以銀白短髮、靛藍髮尾與機能風服裝塑造鮮明而沉穩的角色形象。</p>
+              <small>VRoid Studio・角色設定・視覺設計</small>
+            </article>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <span>洪宏恩・個人履歷</span>
+    <a href="#top">回到頁首 ↑</a>
+  </footer>
+</body>
+</html>
